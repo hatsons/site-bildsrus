@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BILDS RUSSIA | Пополнить игровой счет</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/dheereshag/coloured-icons@master/app/ci.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Russo+One&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Expanded:wght@800&family=Geologica:wght@900&family=Unbounded:wght@800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="css/donate.css">
+</head>
+<body>
+    <!-- Хедер -->
+<header class="header">
+    <div class="container header__container">
+<!---------------------------------------------- МЕНЮ ---------------------------------------------->
+            <nav class="nav" id="navMenu" style="font-family: 'Unbounded', sans-serif;">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="index.html" class="nav__link">ГЛАВНАЯ</a></li>
+                    <li class="nav__item"><a href="#f" class="nav__link">ИГРАТЬ</a></li>
+                    <li class="nav__item"><a href="https://forum-bildsrussia.online/index.php" class="nav__link">ФОРУМ</a></li>
+                    <li class="nav__item"><a href="#about" class="nav__link">ВИКИ</a></li>
+                </ul>
+            </nav>
+
+            <!-- Пример секций с ID -->
+<section id="about">
+    <!-- контент ГЛАВНАЯ -->
+</section>
+
+<section id="f">
+    <!-- контент ИГРАТЬ -->
+</section>
+
+<section id="gallery">
+    <!-- контент ФОРУМ / ГАЛЕРЕЯ -->
+</section>
+            <div class="header__buttons desktop-buttons">
+    <a href="donate.html" class="btn btn--pay">ПОПОЛНЕНИЕ</a>
+</div>
+        </div>
+    </header>
+
+    <section class="donate">
+    <div class="donate__container">
+        <div class="donate__header">
+            <h2 class="donate__title">ПОПОЛНЕНИЕ</h2>
+        </div>
+        
+        <div class="donate__content">
+            <p class="donate__question">Заполните данные</p>
+            
+            <!-- Поле для никнейма -->
+<div class="donate__field">
+    <div class="donate__field-label">Введите ваш игровой никнейм</div>
+    <div class="donate__field-input">
+        <input type="text" id="nicknameInput" placeholder="Никнейм">
+    </div>
+</div>
+
+<!-- Поле для выбора сервера -->
+<div class="donate__field">
+    <div class="donate__field-label">Выберите сервер</div>
+    <div class="donate__field-select">
+        <select id="serverSelect">
+            <option value="" disabled selected>Выберите сервер</option>
+            <option value="server1">RED</option>
+        </select>
+    </div>
+</div>
+            
+            <div class="donate__field">
+                <div class="donate__field-label">Введите сумму</div>
+                <div class="donate__field-input">
+                    <input type="text" id="dollarsInput" placeholder="Сумма" inputmode="numeric" pattern="[0-9]*">
+                </div>
+            </div>
+
+            <div class="donate__result">
+                <span id="resultRub">0 BC =</span> <span id="resultDp">0 BC [Х2]</span>
+            </div>
+            
+            <div class="donate__row">
+                <div class="donate__row-label">Способы пополнения:</div>
+            </div>
+            
+            <div class="donate__agree">
+                <label class="donate__agree-checkbox">
+                    <input type="checkbox" id="agreeCheckbox">
+                    <span>Принимая условия пользовательского соглашения</span>
+                </label>
+            </div>
+            
+            <button class="donate__btn donate__btn--pay" id="payBtn">ОПЛАТИТЬ</button>
+        </div>
+<!-- Сообщение об ошибке внизу блока -->
+<div id="donateError" style="font-family: 'Montserrat', sans-serif; font-weight: 600;" class="donate__error-message"></div>
+        <!-- ТЕКСТ О СПОСОБАХ ОПЛАТЫ СНИЗУ -->
+        <div class="donate__payment-info">
+            <p>
+                К оплате принимаются банковские карты. Для оплаты товара при оформлении заказа в интернет-магазине выберите способ оплаты: банковской картой. 
+                При оплате заказа банковской картой, обработка платежа происходит на авторизационной странице банка, где Вам необходимо ввести данные Вашей банковской карты: 
+                Тип карты, Номер карты, Срок действия карты, CVC2/CVV2 код. 
+                Если Ваша карта подключена к услуге 3D-Secure, Вы будете автоматически переадресованы на страницу банка, выпустившего карту, для прохождения процедуры аутентификации. 
+                Информацию о правилах и методах дополнительной идентификации уточняйте в Банке, выдавшем Вам банковскую карту.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section class="services">
+    <div class="services__container">
+        <h2 class="services__title">УСЛУГИ</h2>
+        
+        <div class="services__grid">
+
+            <div class="services__card">
+                <div class="services__card-name">Изменить имя</div>
+                <div class="services__card-price">50 BC</div>
+            </div>
+            
+            <div class="services__card">
+                <div class="services__card-name">Снять варн</div>
+                <div class="services__card-price">100 BC</div>
+            </div>
+            
+            <div class="services__card">
+                <div class="services__card-name">Все лицензии</div>
+                <div class="services__card-price">150 BC</div>
+            </div>
+            
+            <div class="services__card">
+                <div class="services__card-name">Покупка силы</div>
+                <div class="services__card-price">300 BC</div>
+            </div>
+            
+            <div class="services__card">
+                <div class="services__card-name">Быстрое лечение</div>
+                <div class="services__card-price">75 BC</div>
+            </div>
+            
+            <div class="services__card">
+                <div class="services__card-name">Изменить имя семьи</div>
+                <div class="services__card-price">100 BC</div>
+            </div>
+            
+            <div class="services__card">
+                <div class="services__card-name">Передать семью</div>
+                <div class="services__card-price">100 BC</div>
+            </div>
+            
+            <div class="services__card">
+                <div class="services__card-name">Приобрести военный билет</div>
+                <div class="services__card-price">130 BC</div>
+            </div>
+
+            <div class="services__card">
+                <div class="services__card-name">Звуковой комплект +30 ДН.</div>
+                <div class="services__card-price">285 BC</div>
+            </div>
+
+            <div class="services__card">
+                <div class="services__card-name">Дополнительный слот на дом</div>
+                <div class="services__card-price">2500 BC</div>
+            </div>
+
+            <div class="services__card">
+                <div class="services__card-name">Дополнительный слот под бизнес</div>
+                <div class="services__card-price">5000 BC</div>
+            </div>
+
+            <div class="services__card">
+                <div class="services__card-name">Понижение износа</div>
+                <div class="services__card-price">300 BC</div>
+            </div>
+
+            <div class="services__card">
+                <div class="services__card-name">Вечная медицинская карта</div>
+                <div class="services__card-price">300 BC</div>
+            </div>
+
+            <div class="services__card">
+                <div class="services__card-name">Купить медицинская карту</div>
+                <div class="services__card-price">100 BC</div>
+            </div>
+
+            <div class="services__card">
+                <div class="services__card-name">Уникальная музыка на вход</div>
+                <div class="services__card-price">300 BC</div>
+            </div>
+
+            <div class="services__card">
+                <div class="services__card-name">Повышение закон-сти</div>
+                <div class="services__card-price">5 BC</div>
+            </div>
+
+            <div class="services__card">
+                <div class="services__card-name">Дополнительный слот авто в семью</div>
+                <div class="services__card-price">300 BC</div>
+            </div>
+
+            <div class="services__card">
+                <div class="services__card-name">Смена пола</div>
+                <div class="services__card-price">100 BC</div>
+            </div>
+
+            <div class="services__card">
+                <div class="services__card-name">Дополнительный слот на авто</div>
+                <div class="services__card-price">100 BC</div>
+            </div>
+
+            <div class="services__card">
+                <div class="services__card-name">Номера на авто</div>
+                <div class="services__card-price">85 BC</div>
+            </div>
+
+            <div class="services__card">
+                <div class="services__card-name">Номера телефона</div>
+                <div class="services__card-price">70 BC</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="starter-packs">
+    <div class="starter-packs__container">
+        <h2 class="starter-packs__title">СТАРТОВЫЕ НАБОРЫ</h2>
+        
+        <div class="starter-packs__grid">
+            <!-- СТАРТОВЫЙ -->
+            <div class="starter-packs__card" style="background-image: url('selchan.png'); background-size: cover; background-position: center;">
+    <h3 class="starter-packs__card-title">СЕЛЬЧАНИН</h3>
+    <ul class="starter-packs__card-list">
+        <li>ВАЗ 2115</li>
+        <li>Доп. слот на авто</li>
+        <li>Одежда "Пацанский шмот"</li>
+    </ul>
+    <div class="starter-packs__card-price">110 BC</div>
+</div>
+            
+            <!-- ПРОФЕССИОНАЛ -->
+            <div class="starter-packs__card">
+                <h3 class="starter-packs__card-title">БАНДИТ</h3>
+                <ul class="starter-packs__card-list">
+                    <li>Mercedes-Benz</li>
+                    <li>Доп. слот на авто</li>
+                    <li>Одежда "Решала"</li>
+                </ul>
+                <div class="starter-packs__card-price">350 BC</div>
+            </div>
+            
+            <!-- АВТОРИТЕТ -->
+            <div class="starter-packs__card">
+                <h3 class="starter-packs__card-title">МОЛОДОЙ</h3>
+                <ul class="starter-packs__card-list">
+                    <li>Nissan</li>
+                    <li>Доп. слот на авто</li>
+                    <li>Vip Silver (1 Д.)</li>
+                </ul>
+                <div class="starter-packs__card-price">360 BC</div>
+            </div>
+            
+            <!-- БОСС -->
+            <div class="starter-packs__card">
+                <h3 class="starter-packs__card-title">ГАНГСТЕР</h3>
+                <ul class="starter-packs__card-list">
+                    <li>Bmw</li>
+                    <li>Platinum VIP на 30 д.</li>
+                    <li>Vip Silver (2 Д.)</li>
+                </ul>
+                <div class="starter-packs__card-price">540 BC</div>
+            </div>
+
+            <!-- СТАРТОВЫЙ -->
+            <div class="starter-packs__card">
+                <h3 class="starter-packs__card-title">КРАСАВЧИК</h3>
+                <ul class="starter-packs__card-list">
+                    <li>Одежда "Красавчик</li>
+                    <li>Маска Дали</li>
+                    <li>Vip Gold (3 Д.)</li>
+                </ul>
+                <div class="starter-packs__card-price">650 BC</div>
+            </div>
+            
+            <!-- ПРОФЕССИОНАЛ -->
+            <div class="starter-packs__card">
+                <h3 class="starter-packs__card-title">КРАСОТКА</h3>
+                <ul class="starter-packs__card-list">
+                    <li>Одежда "Красавица"</li>
+                    <li>Шляпа ведьмы</li>
+                    <li>Vip Gold (3 Д.)</li>
+                </ul>
+                <div class="starter-packs__card-price">900 BC</div>
+            </div>
+            
+            <!-- АВТОРИТЕТ -->
+            <div class="starter-packs__card">
+                <h3 class="starter-packs__card-title">ГОНЩИК</h3>
+                <ul class="starter-packs__card-list">
+                    <li>Ducati</li>
+                    <li>Доп. слот на авто</li>
+                    <li>Vip Silver (3 Д.)</li>
+                </ul>
+                <div class="starter-packs__card-price">915 BC</div>
+            </div>
+            
+            <!-- БОСС -->
+            <div class="starter-packs__card">
+                <h3 class="starter-packs__card-title">ДЕПУТАТ</h3>
+                <ul class="starter-packs__card-list">
+                    <li>Toyota</li>
+                    <li>Доп. слот на авто</li>
+                    <li>Vip Gold (3 Д.)</li>
+                </ul>
+                <div class="starter-packs__card-price">1250 BC</div>
+            </div>
+
+            <!-- СТАРТОВЫЙ -->
+            <div class="starter-packs__card">
+                <h3 class="starter-packs__card-title">ВЕДЬМА</h3>
+                <ul class="starter-packs__card-list">
+                    <li>Одежда "Ведьма"</li>
+                    <li>Метла</li>
+                    <li>Vip Gold (3 Д.)</li>
+                </ul>
+                <div class="starter-packs__card-price">2000 BC</div>
+            </div>
+            
+            <!-- ПРОФЕССИОНАЛ -->
+            <div class="starter-packs__card">
+                <h3 class="starter-packs__card-title">УЛЫБКА ЗЛА</h3>
+                <ul class="starter-packs__card-list">
+                    <li>Одежда "Ведьма"</li>
+                    <li>Неоновая маска</li>
+                    <li>Vip Gold (3 Д.)</li>
+                </ul>
+                <div class="starter-packs__card-price">2100 BC</div>
+            </div>
+            
+            <!-- АВТОРИТЕТ -->
+            <div class="starter-packs__card">
+                <h3 class="starter-packs__card-title">СТРАШИЛА</h3>
+                <ul class="starter-packs__card-list">
+                    <li>Одежда "Страшный"</li>
+                    <li>Неоновая маска</li>
+                    <li>Vip Gold (3 Д.)</li>
+                </ul>
+                <div class="starter-packs__card-price">3900 BC</div>
+            </div>
+            
+            <!-- БОСС -->
+            <div class="starter-packs__card">
+                <h3 class="starter-packs__card-title">СМЕРТЬ С КОСОЙ</h3>
+                <ul class="starter-packs__card-list">
+                    <li>Одежда "Крик"</li>
+                    <li>Красная коса</li>
+                    <li>Vip Gold (3 Д.)</li>
+                </ul>
+                <div class="starter-packs__card-price">3900 BC</div>
+            </div>
+            <!-- СТАРТОВЫЙ -->
+            <div class="starter-packs__card">
+                <h3 class="starter-packs__card-title">МАФИОЗИ</h3>
+                <ul class="starter-packs__card-list">
+                    <li>Toyota</li>
+                    <li>Доп. слот на авто</li>
+                    <li>Vip Platinum (5 Д.)</li>
+                </ul>
+                <div class="starter-packs__card-price">4000 BC</div>
+            </div>
+            
+            <!-- ПРОФЕССИОНАЛ -->
+            <div class="starter-packs__card">
+                <h3 class="starter-packs__card-title">МАЖОР</h3>
+                <ul class="starter-packs__card-list">
+                    <li>Mercedes-Benz</li>
+                    <li>Доп. слот на авто</li>
+                    <li>Vip Platinum (5 Д.)</li>
+                </ul>
+                <div class="starter-packs__card-price">5800 BC</div>
+            </div>
+            
+            <!-- АВТОРИТЕТ -->
+            <div class="starter-packs__card">
+                <h3 class="starter-packs__card-title">КОСТИ</h3>
+                <ul class="starter-packs__card-list">
+                    <li>Одежда "Скелетон</li>
+                    <li>Шляпа Ведьмы</li>
+                    <li>Vip Gold (3 Д.)</li>
+                </ul>
+                <div class="starter-packs__card-price">6200 BC</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="footer__inner">
+        <!-- ЛОГОТИП (твой, с переливанием) -->
+        <div class="footer__logo">
+            <div class="logo">
+                <div class="logo-icon">
+                    <img src="imagesicon/logo-gray.png" alt="Logo" class="logo-img-gray">
+                    <img src="imagesicon/logo-color.png" alt="Logo" class="logo-img-color">
+                </div>
+            </div>
+        </div>
+
+        <!-- ССЫЛКИ ДОКУМЕНТОВ -->
+        <div class="footer__docs">
+            <a href="#">Пользовательское соглашение</a>
+            <a href="#">Политика защиты персональной информации</a>
+            <a href="#">Согласие пользователя на обработку персональных данных</a>
+            <a href="#">Согласие на обработку персональных данных, собираемых метрическими программами</a>
+        </div>
+    </div>
+    <div class="footer__payments">
+    <img src="imagesicon/sbp.svg" alt="Mastercard" class="payment-icon">
+    <img src="imagesicon/mastercard.svg" alt="Mastercard" class="payment-icon">
+    <img src="imagesicon/visa.svg" alt="Visa" class="payment-icon">
+    <img src="imagesicon/mir.svg" alt="МИР" class="payment-icon">
+    <img src="imagesicon/dolyami.svg" alt="Долями" class="payment-icon">
+</div>
+</footer>
+
+<script>
+const dollarsInput = document.getElementById('dollarsInput');
+const nicknameInput = document.getElementById('nicknameInput');
+const serverSelect = document.getElementById('serverSelect');
+const resultRub = document.getElementById('resultRub');
+const resultDp = document.getElementById('resultDp');
+const agreeCheckbox = document.getElementById('agreeCheckbox');
+
+// Функция обновления расчёта
+function updateCalculation() {
+    let rawValue = dollarsInput.getAttribute('data-raw') || '0';
+    let dollars = parseInt(rawValue) || 0;
+    let dp = Math.floor(dollars * 2);
+    resultRub.textContent = dollars.toLocaleString() + ' BC =';
+    resultDp.textContent = dp.toLocaleString() + ' BC [Х2]';
+}
+
+// Фильтрация ввода только цифр
+dollarsInput.addEventListener('input', function(e) {
+    let raw = e.target.value;
+    let numbersOnly = raw.replace(/\D/g, '');
+    
+    if (numbersOnly === '') {
+        e.target.value = '';
+        dollarsInput.setAttribute('data-raw', '0');
+    } else {
+        let formatted = parseInt(numbersOnly).toLocaleString();
+        e.target.value = formatted;
+        dollarsInput.setAttribute('data-raw', numbersOnly);
+    }
+    updateCalculation();
+});
+
+// Обработка вставки из буфера
+dollarsInput.addEventListener('paste', function(e) {
+    e.preventDefault();
+    let pastedText = (e.clipboardData || window.clipboardData).getData('text');
+    let numbersOnly = pastedText.replace(/\D/g, '');
+    
+    if (numbersOnly === '') {
+        e.target.value = '';
+        dollarsInput.setAttribute('data-raw', '0');
+    } else {
+        let formatted = parseInt(numbersOnly).toLocaleString();
+        e.target.value = formatted;
+        dollarsInput.setAttribute('data-raw', numbersOnly);
+    }
+    updateCalculation();
+});
+
+// Обработка потери фокуса: если поле пустое — ставим 0
+dollarsInput.addEventListener('blur', function(e) {
+    if (e.target.value === '') {
+        e.target.value = '0';
+        dollarsInput.setAttribute('data-raw', '0');
+        updateCalculation();
+    }
+});
+
+// Кнопка ПОЛУЧИТЬ BC
+document.getElementById('dpBtn').onclick = () => {
+    let dollars = parseInt(dollarsInput.getAttribute('data-raw') || '0');
+    if (dollars === 0) {
+        alert('Введите сумму для получения BC');
+        return;
+    }
+    alert(`Вы получите ${parseInt(dollars) * 2} BC`);
+};
+
+// Кнопка ПОЛУЧИТЬ RP
+document.getElementById('rpBtn').onclick = () => {
+    alert('Переход к оплате RP');
+};
+
+// Кнопка ОПЛАТИТЬ с проверками
+document.getElementById('payBtn').onclick = () => {
+    const nickname = nicknameInput?.value.trim();
+    const server = serverSelect?.value;
+    const isAgreed = agreeCheckbox?.checked;
+    
+    if (!nickname) {
+        alert('Введите ваш игровой никнейм');
+        nicknameInput.focus();
+        return;
+    }
+    if (!server || server === '') {
+        alert('Выберите игровой сервер');
+        serverSelect.focus();
+        return;
+    }
+    if (!isAgreed) {
+        alert('Подтвердите условия пользовательского соглашения');
+        return;
+    }
+    
+    let dollars = parseInt(dollarsInput.getAttribute('data-raw') || '0');
+    if (dollars === 0) {
+        alert('Введите сумму для пополнения');
+        return;
+    }
+    
+    alert(`Оплата ${dollars.toLocaleString()} ₽ (${dollars * 2} BC)\nНикнейм: ${nickname}\nСервер: ${server}`);
+};
+
+updateCalculation();
+</script>
+<script>
+// Кнопка ОПЛАТИТЬ с проверками
+document.getElementById('payBtn').onclick = () => {
+    const nickname = nicknameInput?.value.trim();
+    const server = hiddenServerInput?.value;
+    const isAgreed = agreeCheckbox?.checked;
+    
+    if (!nickname) {
+        alert('Введите ваш игровой никнейм');
+        nicknameInput.focus();
+        return;
+    }
+    if (!server || server === '') {
+        alert('Выберите сервер');
+        return;
+    }
+    if (!isAgreed) {
+        alert('Подтвердите условия пользовательского соглашения');
+        return;
+    }
+    
+    let dollars = parseInt(dollarsInput.getAttribute('data-raw') || '0');
+    if (dollars === 0) {
+        alert('Введите сумму для оплаты');
+        return;
+    }
+    
+    alert(`Оплата ${dollars.toLocaleString()} ₽ (${dollars * 2} BC)\nНикнейм: ${nickname}\nСервер: ${server}`);
+};
+</script>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    // Элементы
+    const errorDiv = document.getElementById('donateError');
+    const dollarsInput = document.getElementById('dollarsInput');
+    const nicknameInput = document.getElementById('nicknameInput');
+    const serverSelect = document.getElementById('serverSelect');
+    const agreeCheckbox = document.getElementById('agreeCheckbox');
+    const payBtn = document.getElementById('payBtn');
+    
+    // Функция показа ошибки
+    function showDonateError(message) {
+        if (errorDiv) {
+            errorDiv.textContent = message;
+            errorDiv.classList.add('show');
+        }
+    }
+    
+    // Функция скрытия ошибки
+    function hideDonateError() {
+        if (errorDiv) {
+            errorDiv.classList.remove('show');
+            errorDiv.textContent = '';
+        }
+    }
+    
+    // Кнопка оплаты
+    if (payBtn) {
+        payBtn.addEventListener('click', function(e) {
+            e.preventDefault();
+            
+            // Скрываем старую ошибку
+            hideDonateError();
+            
+            // Проверка никнейма
+            const nickname = nicknameInput ? nicknameInput.value.trim() : '';
+            if (!nickname) {
+                showDonateError('В поле "Никнейм" введите свой игровой никнейм своего сервера!');
+                return;
+            }
+            
+            // Проверка сервера
+            const server = serverSelect ? serverSelect.value : '';
+            if (!server || server === '') {
+                showDonateError('Выберите сервер');
+                return;
+            }
+
+            // Проверка суммы
+            let rawValue = dollarsInput ? dollarsInput.getAttribute('data-raw') : '0';
+            let dollars = parseInt(rawValue) || 0;
+            if (dollars === 0) {
+                showDonateError('Введите сумму пополнения');
+                return;
+            }
+            
+            // Проверка чекбокса
+            const isAgreed = agreeCheckbox ? agreeCheckbox.checked : false;
+            if (!isAgreed) {
+                showDonateError('Примите условия пользовательского соглашения');
+                return;
+            }
+            
+            
+            // Если всt отлично
+            showDonateError('Оплата выполнена успешно');
+            // Здесь можно отправить данные на сервер
+        });
+    }
+});
+</script>
+</body>
+</html>

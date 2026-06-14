@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BILDS RUSSIA | Играй в Россию с бонусами на своем телефоне</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/dheereshag/coloured-icons@master/app/ci.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Russo+One&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Expanded:wght@800&family=Geologica:wght@900&family=Unbounded:wght@800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="api/online.php">
+    <link rel="stylesheet" href="SampQueryAPI.php">
+</head>
+<body>
+    <!-- Хедер -->
+<header class="header">
+    <div class="container header__container">
+<!---------------------------------------------- МЕНЮ ---------------------------------------------->
+            <nav class="nav" id="navMenu" style="font-family: 'Unbounded', sans-serif;">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="main.html" class="nav__link">ГЛАВНАЯ</a></li>
+                    <li class="nav__item"><a href="#f" class="nav__link">ИГРАТЬ</a></li>
+                    <li class="nav__item"><a href="https://forum-bildsrussia.online/index.php" class="nav__link">ФОРУМ</a></li>
+                    <li class="nav__item"><a href="#about" class="nav__link">ВИКИ</a></li>
+                </ul>
+            </nav>
+            <div class="header__buttons desktop-buttons">
+    <a href="donate.html" class="btn btn--pay">ПОПОЛНЕНИЕ</a>
+</div>
+        </div>
+    </header>
+
+<!-- Счетчик онлайн -->
+<div class="online-block">
+    <span class="online-label">Сейчас играют</span>
+    <span class="online-number" id="total-players">0</span>
+</div>
+
+
+    <div id="loading-bar" class="loading-bar"></div>
+
+<!-- КНОПКА НАВЕРХ -->
+<button id="goToTopBtn" class="go-to-top">
+    <span class="go-to-top__text">НАВЕРХ</span>
+     <i class="fas fa-angle-double-up"></i>
+</button>
+
+<section class="connect" style="margin-top: 1400px;">
+    <div class="connect__container">
+        <h2 class="connect__title">БУДЕМ НА СВЯЗИ</h2>
+        <p class="connect__desc">
+            Узнавай все новости в числе первых, общайся и заводи знакомства в наших соцсетях, 
+            стань частью комьюнити единомышленников и ощути недосягаемый 
+            уровень погружения в виртуальный мир Bilds Russia!
+        </p>
+        
+<div class="connect__grid">
+    <!-- DISCORD (SVG - свой) -->
+<a href="https://vk.com/bildsrussia" target="_blank" class="connect__card-link">
+    <div class="connect__card">
+        <div class="connect__card-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.128 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/>
+            </svg>
+        </div>
+        <div class="connect__card-content">
+            <strong>DISCORD</strong>
+            </div>
+        </div>
+    </a> 
+    <!-- YOUTUBE (Font Awesome) -->
+<a href="https://t.me/crmp_bilds" target="_blank" class="connect__card-link">
+    <div class="connect__card">
+        <i class="fab fa-youtube connect__card-icon"></i>
+        <div class="connect__card-content">
+            <strong>YOUTUBE</strong>
+            </div>
+        </div>
+    </a>
+    <!-- ВКОНТАКТЕ (Font Awesome) -->
+<a href="https://vk.com/bildsrussia" target="_blank" class="connect__card-link">
+    <div class="connect__card">
+        <i class="fab fa-vk connect__card-icon"></i>
+        <div class="connect__card-content">
+            <strong>ОФИЦИАЛЬНАЯ ГРУППА</strong>
+        </div>
+    </div>
+</a>    
+    <!-- TELEGRAM (Font Awesome) -->
+<a href="https://t.me/crmp_bilds" target="_blank" class="connect__card-link">
+    <div class="connect__card">
+        <i class="fab fa-telegram-plane connect__card-icon"></i>
+        <div class="connect__card-content">
+            <strong>TELEGRAM</strong>
+            </div>
+        </div>
+    </a>
+    <!-- TIKTOK (Font Awesome) -->
+<a href="https://t.me/crmp_bilds" target="_blank" class="connect__card-link">
+    <div class="connect__card">
+        <i class="fab fa-tiktok connect__card-icon"></i>
+        <div class="connect__card-content">
+            <strong>TIKTOK</strong>
+            </div>
+        </div>
+    </a>
+</div>
+    </div>
+</section>
+
+<footer class="footer">
+  <div class="footer__container">
+
+    <!-- ЛОГО -->
+    <div class="footer__left">
+      <img src="logo.png" alt="GTA5RP" class="footer__logo">
+    </div>
+
+    <!-- ДОКУМЕНТЫ -->
+    <div class="footer__docs">
+      <a href="#" class="footer__link">Пользовательское соглашение</a>
+      <a href="#" class="footer__link">Политика защиты персональной информации</a>
+      <a href="#" class="footer__link">Согласие пользователя на обработку персональных данных</a>
+      <a href="#" class="footer__link">Политика использования файлов cookies</a>
+      <a href="#" class="footer__link">Согласие на обработку персональных данных, собираемых метрическими программами</a>
+    </div>
+
+  <!-- НИЖНИЙ БЛОК -->
+  <div class="footer__bottom">
+    <p>GTA5RP — проект не связан с Rockstar Games</p>
+    <p>© 2026 GTA5RP</p>
+  </div>
+  <div class="footer__payments">
+      <span>Mastercard</span>
+      <span>VISA</span>
+      <span>МИР</span>
+      <span>ДОЛЯМИ</span>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('.footer .logo').forEach(logo => {
+    logo.addEventListener('click', function(e) {
+        e.stopPropagation();
+        
+        // Добавляем класс active
+        this.classList.add('active');
+        
+        // Через 1.5 секунды возвращаем обратно
+        setTimeout(() => {
+            this.classList.remove('active');
+        }, 1500);
+    });
+});
+</script>
+<script>
+// ========== КНОПКА НАВЕРХ ==========
+(function() {
+    const goToTopBtn = document.getElementById('goToTopBtn');
+    
+    if (!goToTopBtn) return;
+    
+    // Показываем кнопку при прокрутке более 300px
+    window.addEventListener('scroll', function() {
+        if (window.scrollY > 300) {
+            goToTopBtn.classList.add('show');
+        } else {
+            goToTopBtn.classList.remove('show');
+        }
+    });
+    
+    // При нажатии плавно поднимаемся вверх
+    goToTopBtn.addEventListener('click', function() {
+        window.scrollTo({
+            top: 0,
+            behavior: 'smooth'
+        });
+    });
+})();
+</script>
+<script>
+// ========== ПОЛОСКА ЗАГРУЗКИ ==========
+(function() {
+    const loadingBar = document.getElementById('loading-bar');
+    
+    // Запускаем анимацию
+    let width = 0;
+    const interval = setInterval(function() {
+        if (width < 90) {
+            width += Math.random() * 10;
+            loadingBar.style.width = width + '%';
+        }
+    }, 200);
+    
+    // Когда страница полностью загрузилась
+    window.addEventListener('load', function() {
+        loadingBar.style.width = '100%';
+        setTimeout(function() {
+            loadingBar.style.opacity = '0';
+            setTimeout(function() {
+                loadingBar.style.display = 'none';
+            }, 500);
+        }, 500);
+        clearInterval(interval);
+    });
+})();
+</script>
+<script>
+// ========== ПОДСВЕТКА АКТИВНОЙ СТРАНИЦЫ ==========
+// ========== ФИКСАЦИЯ АКТИВНОЙ КНОПКИ ПРИ СКРОЛЛЕ ==========
+document.addEventListener('DOMContentLoaded', function() {
+    const navLinks = document.querySelectorAll('.nav__link');
+    
+    // Функция проверки, какой блок в видимой зоне
+    function setActiveLink() {
+        const sections = document.querySelectorAll('section, div[id]');
+        let currentSection = '';
+        const scrollPosition = window.scrollY + 150; // +150 для навигации
+        
+        sections.forEach(section => {
+            const sectionTop = section.offsetTop;
+            const sectionBottom = sectionTop + section.offsetHeight;
+            
+            if (scrollPosition >= sectionTop && scrollPosition < sectionBottom) {
+                currentSection = '#' + section.id;
+            }
+        });
+        
+        navLinks.forEach(link => {
+            link.classList.remove('active');
+            if (link.getAttribute('href') === currentSection) {
+                link.classList.add('active');
+            }
+        });
+    }
+    
+    // При скролле обновляем активную кнопку
+    window.addEventListener('scroll', setActiveLink);
+    
+    // При клике на ссылку — тоже обновляем и плавно скроллим
+    navLinks.forEach(link => {
+        link.addEventListener('click', function(e) {
+            e.preventDefault();
+            const targetId = this.getAttribute('href');
+            const targetElement = document.querySelector(targetId);
+            
+            if (targetElement) {
+                // Убираем активный класс у всех
+                navLinks.forEach(l => l.classList.remove('active'));
+                // Добавляем на нажатую
+                this.classList.add('active');
+                
+                // Плавный скролл
+                targetElement.scrollIntoView({
+                    behavior: 'smooth',
+                    block: 'start'
+                });
+            }
+        });
+    });
+    
+    // Запускаем при загрузке
+    setActiveLink();
+});
+</script>
+<script>
+// Получаем онлайн с твоего PHP
+async function updateOnline() {
+    try {
+        const response = await fetch('online.php');
+        const data = await response.json();
+        document.getElementById('total-players').innerText = data.online;
+    } catch (error) {
+        console.error('Ошибка:', error);
+        document.getElementById('total-players').innerText = '0';
+    }
+}
+
+updateOnline();
+setInterval(updateOnline, 30000);
+</script>
+
+</body>
+</html>
